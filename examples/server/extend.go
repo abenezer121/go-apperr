@@ -6,7 +6,7 @@ import (
 	"fmt"
 	"net/http"
 
-	apperr "github.com/gebeta/go-apperr"
+	apperr "github.com/abenezer121/go-apperr"
 )
 
 // 1. Define your project-specific error codes
